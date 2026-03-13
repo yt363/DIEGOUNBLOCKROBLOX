@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Roblox Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Roblox Portal</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="games.html">Games</a>
+<a href="https://www.roblox.com" target="_blank">Roblox</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<h2>Discover Popular Roblox Games</h2>
+<p>Browse and launch your favorite games.</p>
+
+<a class="btn" href="games.html">Browse Games</a>
+
+</section>
+
+<section class="featured">
+
+<h2>Featured Games</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<img src="https://tr.rbxcdn.com/bloxfruits" alt="">
+<h3>Blox Fruits</h3>
+<a href="https://www.roblox.com/games/2753915549" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<img src="https://tr.rbxcdn.com/adoptme" alt="">
+<h3>Adopt Me</h3>
+<a href="https://www.roblox.com/games/920587237" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<img src="https://tr.rbxcdn.com/petsim" alt="">
+<h3>Pet Simulator</h3>
+<a href="https://www.roblox.com/games/6284583030" target="_blank">Play</a>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>Unofficial Roblox fan portal</p>
+</footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Games</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<h1>Game Library</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="games.html">Games</a>
+</nav>
+
+<input
+type="text"
+id="search"
+placeholder="Search games..."
+onkeyup="searchGames()">
+
+</header>
+
+<div id="gameList" class="card-grid">
+
+<div class="card">
+<h3>Blox Fruits</h3>
+<a href="https://www.roblox.com/games/2753915549" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<h3>Adopt Me</h3>
+<a href="https://www.roblox.com/games/920587237" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<h3>Pet Simulator</h3>
+<a href="https://www.roblox.com/games/6284583030" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<h3>Build A Boat</h3>
+<a href="https://www.roblox.com/games/537413528" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<h3>Brookhaven RP</h3>
+<a href="https://www.roblox.com/games/4924922222" target="_blank">Play</a>
+</div>
+
+<div class="card">
+<h3>Doors</h3>
+<a href="https://www.roblox.com/games/6516141723" target="_blank">Play</a>
+</div>
+
+</div>
+
+</body>
+</html>
